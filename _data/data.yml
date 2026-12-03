@@ -1,0 +1,37 @@
+sidebar:
+  position: right
+  about: false
+  education: false
+  name: Mohammad Aqif Irfan Abdullah Ismail
+  tagline: Computer System Operation | Internship Applicant
+  avatar: aqif-profile.png
+  email: bendyzero190.567@gmail.com
+  phone: "011-1201 1948"
+  address: Mukah, Sarawak, Malaysia
+career-profile:
+  title: Career Objective
+  summary: Motivated and responsible Computer System Operation graduate seeking an internship opportunity to apply technical knowledge and gain practical experience.
+education:
+  title: Education & Qualifications
+  info:
+    - degree: Malaysian Skills Certificate (SKM) Level 3 – Computer System Operation
+      university: Sarawak Skills Mukah
+      time: 2026
+      details: NOSS Code IT-020-3:2013
+experiences:
+  title: Practical Experience & Projects
+  info:
+    - role: Computer System Practical Training
+      time: Training and project activities
+      company: Sarawak Skills Mukah
+      details: Computer maintenance, troubleshooting, formatting and Windows installation practice.
+skills:
+  title: Technical Skills
+  toolset:
+    - name: Computer Hardware Maintenance
+    - name: Software Management
+    - name: Troubleshooting
+    - name: Windows Installation
+    - name: Basic Networking
+    - name: Microsoft Word & PowerPoint
+footer: Mohammad Aqif Irfan Abdullah Ismail
