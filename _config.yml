@@ -6,7 +6,7 @@ url: 'https://shxhmrvl.github.io'
 
 #change it according to your repository name
 # disabling since we are using a custom domain
-baseurl: '/resume-cv' 
+baseurl: '' 
 
 description: Resume Mohammad Aqif Irfan Abdullah Ismail
 # Style will be applied only after restarting the build or serve. Just choose one of the options.
